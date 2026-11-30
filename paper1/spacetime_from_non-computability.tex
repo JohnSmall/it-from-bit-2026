@@ -1,3 +1,5 @@
+% EDITED 2026-11-30 scripts/patch_clock_massless_clause_2026-11-30T2012.py
+% EDITED 2026-11-30 scripts/patch_clock_cycle_record_2026-11-30T2010.py
 % EDITED 2026-11-07 scripts/patch_qutrit_hopf_rulings_2026-11-07T1700.py
 % EDITED 2026-10-07 scripts/patch_infinite_not_flat_2026-10-07T1400.py
 % EDITED 2026-09-27 scripts/patch_spacelike_inversion_2026-09-27T1800.py
@@ -81,12 +83,35 @@ invitation.
 \label{sec:comp-distance}
 
 A computation carries a state from axioms to a theorem in a number of steps.
-Counting the computable steps between two states gives a real measure---time. A
-physical clock counts completed irreversible loops, so proper time literally
-counts loop completions and the metric $\mathrm{d}\tau^{2}=g_{\mu\nu}\,
-\mathrm{d}x^{\mu}\mathrm{d}x^{\nu}$ is a loop-density tensor, the conversion from
-coordinate intervals to loop counts; Toffoli's reading of the Lagrangian as a
-count of action quanta is the same statement \autocite{toffoli_2003}.
+Counting the computable steps between two states gives a real measure---time. To
+see what the steps are, take time operationally, as what a clock reads, and ask what a clock is.
+It is two things: a periodic process and a register. The process returns to its state and is
+reversible; the register does not return, because each completed cycle is copied into a record,
+and a record is what \textsc{fanout} cannot unwrite (\S\ref{sec:fanout-boundary}). The
+irreversibility of timekeeping therefore lies in the counting and not in the oscillation, and it
+has a measurable price: each recorded tick produces entropy, and the accuracy of a clock is
+bounded by the entropy it produces per tick, a relation derived for an autonomous quantum clock
+and measured on a driven membrane \autocite{pearson2021timekeeping}.
+%% VERIFY-SUPPORT 2026-11-30: pearson2021timekeeping was read in full on 2026-09-18 and supports
+%% the clockwork/register split (their Fig. 1), accuracy linear in entropy per tick (measured for
+%% the membrane clock) and the register as the irreversible part (their Sec. V). It does not
+%% prove that every clock must pay; the sentence above claims no more than it shows. The quantum
+%% relation N = Delta S_tick / 2 k_B is Erker et al. 2017, taken from Pearson et al.'s use of it.
+%% lan2013compton is cited below for the Compton frequency as a clock; metadata verified
+%% 2026-09-20, support from the title and abstract only.
+A tick is thus a cycle closed in the clock's own state space and left open in the world --- a
+turn of a helix, not a closed curve --- and we call a cycle so recorded an irreversible loop. The
+elementary periodic process needs no mechanism. The action of a free particle is
+$-mc^{2}\!\int\!\mathrm{d}\tau$, so its rest-frame phase advances by one cycle for each
+$h/mc^{2}$ of proper time, and proper time along a worldline is a count of cycles
+\autocite{lan2013compton}; the phase accumulates reversibly, and a cycle of it becomes a step of
+the computation when it is recorded. A massless particle has no such phase: its worldline is null,
+its proper time is zero, and it keeps no clock of its own, entering the count only through the
+records written where it is emitted and absorbed. Proper time is in this sense a count of completed
+irreversible loops, and the metric $\mathrm{d}\tau^{2}=g_{\mu\nu}\,
+\mathrm{d}x^{\mu}\mathrm{d}x^{\nu}$ is the conversion from coordinate intervals to that count;
+Toffoli's reading of the Lagrangian as a count of action quanta is the same statement
+\autocite{toffoli_2003}.
 
 Spacelike separation is the complementary, non-computable measure. Define the
 non-computable distance between two propositions, relative to an axiom system, as
