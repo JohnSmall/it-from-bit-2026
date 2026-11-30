@@ -1085,3 +1085,12 @@ have not been checked since.
       op:qcd-scale is used.
 
 - (2026-11-21, JS ruling) Mass-gap thread parked: too speculative for Paper 1 except to name problems with the framework's approach. Ledger, open-problem and invalid-route entries written 2026-11-21; revisit from `knowledge/sessions/mass_gap_relationship_cost_2026-11-21T0800.md`.
+
+## 2026-11-30: Kaluza--Klein in fifteen dimensions and the generations (Fable session)
+
+- (2026-11-30, JS ruling) Parked: too speculative for Paper 1, kept as a line of investigation.
+  No ledger entries, no import, no paper text. Revisit from
+  `knowledge/sessions/kaluza_klein_fifteen_sedenion_2026-11-30T0120.md` (script
+  `scripts/kaluza_klein_fifteen_sedenion_2026-11-30T0120.py`, 30/30 PASS; batch
+  `bib/kaluza_klein_fifteen_sedenion_refs_2026-11-30T0130.bib`, not imported). It continues the
+  parked `knowledge/sessions/kaluza_klein_size_vs_algebra_2026-10-30T1200.md`.
