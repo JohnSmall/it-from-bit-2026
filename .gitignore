@@ -90,7 +90,7 @@ svg-inkscape/
 # Dated backups of config files, e.g. .gitignore.bak-2026-10-21. These do not
 # end in .bak so the rule above misses them, and a `git add -A` would sweep
 # them into the repository.
-*.bak-[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]
+*.bak-[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]*
 
 # --- who is working here ---------------------------------------------
 # Written by the agent on its first run in a fresh clone, from answers the

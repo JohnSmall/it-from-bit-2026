@@ -1,3 +1,5 @@
+% EDITED 2026-11-25: bibliography added to the table of contents (scripts/patch_bib_in_toc_2026-11-25T0915.py)
+% EDITED 2026-11-25: table of contents added to the front matter (scripts/patch_add_toc_2026-11-25T0900.py)
 % EDITED 2026-10-31 scripts/patch_version_0_6_2026-10-31T1619.py
 % EDITED 2026-10-29 scripts/patch_continuity_tower_premise_2026-10-29T1500.py
 % EDITED 2026-09-16 scripts/patch_colophon_2026-09-16T1700.py
@@ -97,6 +99,11 @@ simple quantum circuits for particle interactions. There are many gaps in the pr
 list a number of open problems.
 \end{abstract}
 \noindent\rule{\textwidth}{0.4pt}
+
+\clearpage
+\setcounter{tocdepth}{2}   % sections and subsections; 3 would add subsubsections
+\tableofcontents
+\clearpage
 
 \section{Introduction}
 The fact that a quantum state, by virtue of superposition, can represent the classically
@@ -319,5 +326,5 @@ quantum circuits are in \S\ref{sec:interactions}
   \input{appendices/appendix_zd_structure_2026-09-01}
 \end{appendices}
 
-\printbibliography
+\printbibliography[heading=bibintoc]
 \end{document}
