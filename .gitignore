@@ -141,3 +141,12 @@ media/*
 
 # --- Lean 4 / Lake build artefacts (lean/) ----------------------------
 lean/.lake/
+
+# --- RFC 3161 timestamp artefacts -------------------------------------
+# The request is a transient intermediate. The token covers the exact bytes
+# of one build of a PDF, and PDFs are themselves ignored above, so a token
+# committed here would describe a file nobody has any more. Keep the ledger
+# (*.timestamps.tsv), which is small and append-only; retain a token only
+# alongside the PDF it covers, at release time.
+*.tsq
+*.pdf.tsr

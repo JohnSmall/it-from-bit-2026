@@ -1,0 +1,4 @@
+utc_recorded	tsa_time	sha256	authority
+2026-12-15T07:13:44Z	Dec 15 07:13:44 2026 GMT	0a839a7d4f56cf6b83bc98f7ac2fd6b06fac14b163816b441f28b56dd6af1823	http://timestamp.digicert.com
+2026-12-15T07:15:17Z	Dec 15 07:15:17 2026 GMT	923100fd9911b3b76f0ce3cfc1d24b7cb37931a9d2acae758213aadb33d0f43d	http://timestamp.digicert.com
+2026-12-15T07:32:33Z	Dec 15 07:32:33 2026 GMT	3e019185877b04fab2972c7005ea300f6f07bea47d5c0c959cbc2535321e0131	http://timestamp.digicert.com
