@@ -1094,3 +1094,111 @@ have not been checked since.
   `scripts/kaluza_klein_fifteen_sedenion_2026-11-30T0120.py`, 30/30 PASS; batch
   `bib/kaluza_klein_fifteen_sedenion_refs_2026-11-30T0130.bib`, not imported). It continues the
   parked `knowledge/sessions/kaluza_klein_size_vs_algebra_2026-10-30T1200.md`.
+
+## 2026-11-30: the splitting of the two heavy steriles (Fable session)
+
+- [ ] `knowledge/sessions/sterile_splitting_degenerate_pair_2026-11-30T2220.md`
+      (script `scripts/sterile_splitting_degenerate_pair_2026-11-30T2220.py`,
+      18/18; batch `bib/sterile_splitting_refs_2026-11-30T2225.bib`, eight
+      entries, VERIFY-SUPPORT, not imported). Conditional result: if the two
+      steriles are the all-L and all-R assignments with one mass mechanism,
+      the bare pair is degenerate and Delta M = (m_3 - m_2)[1 + 5.4 (ln(mu_0/M)
+      + c)], 0.04 eV to 8 eV. S_3 does not force the degeneracy. Owed: the
+      scale mu_0, the finite constant c, the body of Antusch et al. 2019 and
+      of Antusch et al. 2002. JS to rule on the proposed ledger entries
+      (section 8) and on three problems for Paper 1: exact psi gives rank one
+      and no leptonic mixing (6a); Table tab:neutrino takes m_1 = 0 from the
+      seesaw and m_2, m_3 from the triality form, which gives m_1 = 0.225 meV
+      (6b); the K_3 note and the sedenion section count the two steriles
+      differently (6c). The resonant-leptogenesis prospect of the 2026-09-21
+      entry is closed at leading order by alignment (section 7).
+      Extended T2240 (section 9, script Part H, 21/21, batch now fifteen
+      entries): the LZ 248 keV event is not the sterile pair (splitting four
+      to seven orders too small, both steriles decay within 4.5e-15 s at any
+      Yukawa couplings, no vertex). A stable sterile costs m_2 = 0 or a third
+      mode. If the event hardens as TeV-scale electroweak dark matter it
+      refutes the desert prediction. Owed: the LZ collaboration paper itself
+      (VERIFY-CITE). The K_3 note's line that the steriles' abundance should
+      match the dark-matter density is a fossil.
+
+## 2026-12-06: Penrose, massless clocks and the loop count (Fable session)
+
+- [ ] `knowledge/sessions/penrose_massless_clocks_loop_count_2026-12-06T1500.md`
+      (script `scripts/penrose_massless_clocks_loop_count_2026-12-06T1500.py`,
+      26/26; batch `bib/penrose_massless_clocks_refs_2026-12-06T1515.bib`,
+      fifteen entries, not imported; only Penrose's EPAC 2006 paper was read).
+      Result: mass is the exchange rate of both of the paper's counts. The
+      massive propagator's surprisal is linear in the interval with slope
+      mc/hbar (phase inside the cone, modulus outside); the massless one is
+      logarithmic and records only the cone. The tick is a chirality reversal
+      of the zigzag the paper already adopts, m tau reversals at every
+      velocity. The ruler is a clock and two light rays, 2s/lambda_C ticks.
+      JS to rule on the proposed entries (section 11) and four problems for
+      Paper 1 (section 10): real and imaginary are assigned the opposite way
+      round to the propagator (10a, touches sec:jacobson); the Compton clock
+      citation was contested (10b); the zigzag is cited to Shadows of the Mind
+      with Road to Reality page numbers (10c, VERIFY-CITE); Penrose is uncited
+      at the massless clause (10d). The framework does not support conformal
+      cyclic cosmology: it gives the massless neutrino and refuses proton
+      decay and a fading electron mass. Its own conjecture for Paper 2: the
+      remote future runs out of records, not of mass. Owed: Cycles of Time
+      and Road to Reality page checks; the bodies of Jacobson--Schulman 1984,
+      Wolf et al. 2011 and Schleich et al. 2013.
+- [x] 2026-12-06T1815, at JS's instruction: zigzag citation retargeted from
+      `Penrose1994` (Shadows of the Mind) to `penrose2004road` (The Road to
+      Reality, sec. 25.2) in the quantum-numbers and interactions sections;
+      item imported into `self-ref-2026-cited`, `references.bib` re-exported.
+      Unbuilt. Still VERIFY-CITE: the last page (632), the quoted phrase
+      "slightly non-standard", and p. 382 of Shadows of the Mind for the
+      tipped cone.
+- [ ] Same note, section 13 (script
+      `scripts/ruler_unit_associator_selection_2026-12-06T1825.py`, 8/8):
+      "the sphere that cannot be a ruler gives rulers their unit", expanded
+      and corrected. The scale is the debt against the selection (magnitude
+      v), not a property of the octonionic rung; the paper's symmetric phase
+      is Penrose's massless universe; the hadronic scale is the exception
+      owed. Replaces the fourth proposed ledger entry of section 11.
+
+## 2026-12-11: indistinguishability and the Mind Projection Fallacy (Fable session)
+
+- [ ] `knowledge/sessions/indistinguishability_mind_projection_2026-12-11T0715.md`
+      (script `scripts/indistinguishability_mind_projection_2026-12-11T0715.py`,
+      38/38; batch `bib/indistinguishability_mind_projection_refs_2026-12-11T0725.bib`,
+      26 entries, not imported; read in full: de Barros and Holik 2020, Jaynes
+      1990 "Probability Theory as Logic", Jaynes 1992 "The Gibbs Paradox").
+      Result: Jaynes introduces the fallacy with the Bose--Fermi argument and
+      rejects it, so the proposal needs a licence condition. Ignorance of the
+      agent's own pointer assignment equals label symmetry of the objects for
+      every relational observable (projection lemma, the S_N case of
+      Aharonov--Susskind). Ignorance of a label that exists gives Boltzmann,
+      and hidden labels are counted. What makes the ignorance ontological is
+      that no record exists anywhere: the exchange character is the fidelity
+      of relabelling, chi |gamma|^2. "Same particle?" has a Kirkwood--Dirac
+      quasi-probability, T/(T-R) and -R/(T-R) for bosons, ordinary once
+      |gamma|^2 <= R/T. JS to rule on: eight proposed ledger entries, one open
+      problem (`op:exchange-sign`) and two invalid routes (section 13); and
+      three findings against Paper 1 (section 11): F1 `app:fanout-boundary`
+      "needs no further postulate" reaches the indistinguishability postulate,
+      not symmetrisation or the sign; F2 `what_is_a_quantum_state.tex` uses
+      the fallacy as a licensed switch while Jaynes's own first example is the
+      move he condemns; F3 a refinement of "precisely". Side remark, RHYME
+      only: the Koide Gram matrix is a distinguishability matrix, K its
+      purity, 3 delta its triad phase (section 12). The paper under
+      discussion has three misprints (eqs 13, 44b, A1i) and its step from
+      particle indistinguishability to no-signalling should not be leaned on.
+      Owed: bodies of Bartlett--Rudolph--Spekkens, Messiah--Greenberg,
+      Doplicher--Roberts, Lawvere 1970, Menssen et al.; Bell 1966 wording;
+      Landau--Lifshitz section number.
+    - Addendum 2026-12-11T1157 (note section 16): proposed OPEN
+      `op:negativity-indistinguishability` (negativity as witness of an
+      unrecorded label; PASS/FAIL stated) and one invalid route (negativity on
+      a sector does not give exchange symmetry on that sector). Script
+      `scripts/negativity_to_indistinguishability_2026-12-11T1157.py`, 12/12.
+      Awaits JS's ruling; nothing written to the ledgers.
+
+## 2026-12-15: Szangolies, "Quantum Advantage needs Multiple Perspectives" (Fable reading)
+
+    - Note `knowledge/sessions/szangolies_multiple_perspectives_reading_2026-12-15T0726.md`;
+      one-entry batch `bib/szangolies_multiple_perspectives_refs_2026-12-15T0726.bib`
+      (unimported). Three proposed entries await JS. Bears on findings F2 and
+      F3 and on `op:negativity-indistinguishability` item (v).

@@ -125,3 +125,30 @@ beyond naming the problems.
 - **OPEN** The gap in QCD with quarks: the string breaks, there is no area
   law, and the lightest state is the pion. The framework has no account of
   chiral symmetry breaking in this thread. No PASS/FAIL yet.
+
+## 2026-12-11 -- negativity as witness of an unrecorded label (see sessions/indistinguishability_mind_projection_2026-12-11T0715.md, section 16)
+
+Entered at JS's instruction, 2026-12-11.
+
+- **OPEN** `op:negativity-indistinguishability`. De Barros and Holik (2020)
+  argue from indistinguishability to a signed probability space and do not
+  show the converse. Setting: a finite label L acted on by a permutation
+  group, a measured sector S, record states in the complement with Gram
+  matrix G (G = 1 a full record, |G_ij| = 1 none), and the Kirkwood--Dirac
+  values of L-labelled histories over a stated class of circuits and boundary
+  conditions. Let N(G) be the supremum over boundary conditions of the
+  negative mass. PASS: a theorem with (i) N(G) = 0 iff G = 1; (ii) N monotone
+  in the off-diagonal moduli of G; (iii) N maximal iff |G_ij| = 1 for all
+  pairs, the state on S then spanning a one-dimensional representation of the
+  permutation group; (iv) a stated treatment of the fermion sign, for which
+  the two-particle instance has N = 0 at every G; (v) the context label of a
+  CHSH scenario exhibited as an instance, so that a positive contextuality
+  index certifies an unrecorded label without reference to particle exchange.
+  FAIL before checking: any statement whose conclusion is exchange symmetry
+  of the state on the measured sector (vacuous for pure states, false for
+  mixed); any statement that holds for product states; any statement that
+  needs the particles to be of one species. FAIL on checking: a bosonic
+  circuit in the class with G != 1 and N = 0, or maximal N with some
+  |G_ij| < 1. Known: (i) and (ii) for two bosons at a beam splitter
+  (`scripts/negativity_to_indistinguishability_2026-12-11T1157.py`, 12/12).
+  Not known: N particles, where G carries triad phases; (iv); (v).

@@ -1,3 +1,4 @@
+% EDITED 2026-12-12 scripts/patch_fanout_open_problem_negativity_indistinguishability_2026-12-12T2159.py
 % =====================================================================
 % Moved to appendices, 2026-08-17
 %  SECTION: The FANOUT Boundary (app:fanout-boundary; subsection
@@ -130,6 +131,32 @@ particle'' is a phrase whose truth-conditions exist on one side of the boundary 
 other --- which is why the indistinguishability of identical quantum particles needs no further
 postulate here: it is the pre-firing face of the same fact.
 
+% BEGIN op:negativity-indistinguishability (added 2026-12-12)
+% Support: debarros2020indistinguishability read in full 2026-12-11; the chain
+% "Indistinguishability => No-signal => Negative probabilities" is their sec. 4, and the
+% conclusion states no converse. The singlet and beam-splitter statements are the framework's
+% own (scripts/indistinguishability_mind_projection_2026-12-11T0715.py and
+% scripts/negativity_to_indistinguishability_2026-12-11T1157.py).
+\begin{openproblem}[Negativity as the witness of an unrecorded label]
+\label{op:negativity-indistinguishability}
+The corollary runs from the absence of a record to the absence of a fact about which particle is
+which. The converse is not established. De Barros and Holik argue from indistinguishability to a
+signed probability space and not back \autocite{debarros2020indistinguishability}, and the naive
+converse is false: an electron and a proton in a spin singlet violate the CHSH inequality and are
+perfectly distinguishable. What can be asked is narrower. Let a label, of a particle or of a
+measurement context, have record states with Gram matrix $G$ in everything outside the measured
+sector, and let $N(G)$ be the largest negative mass that the Kirkwood--Dirac values of the labelled
+histories attain over all boundary conditions. Show that $N(G) = 0$ exactly when the record is
+complete, that $N$ increases with the moduli of the off-diagonal entries of $G$, and that $N$ is
+maximal exactly when no record exists, the state then spanning a one-dimensional representation of
+the permutation group; or exhibit a circuit for which one of these fails. The first two statements
+hold for two bosons at a beam splitter, where the value assigned to ``the particles were
+exchanged'' is negative exactly when $|\gamma|^2 > R/T$, for record overlap $\gamma$ and reflection
+and transmission probabilities $R$ and $T$. For two fermions the same value is a probability at
+every overlap, so any resolution must say what the sign of the exchange does to the witness.
+\end{openproblem}
+% END op:negativity-indistinguishability
+
 \subsection{Three more faces of the same boundary}
 
 The categorical definition above is one derivation of the boundary; three others arrive from
@@ -228,7 +255,8 @@ decoherence, record as one event's four faces; the identity corollary; the one-q
 theorem via Proposition~\ref{prop:f1-dictionary}. Candidate, flagged as such: the register-level
 selection argument --- classicality as the origin of the preferred $\mathbb{C}$ --- delivered to
 the honest-debt subsection in exactly the form promised there. Owed, and numbered: the uniqueness
-of the selection (Open Problem~\ref{op:fanout-selection}); the functorial completion and the
+of the selection (Open Problem~\ref{op:fanout-selection}); the converse of the identity corollary
+(Open Problem~\ref{op:negativity-indistinguishability}); the functorial completion and the
 signed-to-complex join, both carried as cargo of Open Problem~\ref{op:sigma-functor}. The
 infinite-dimensional extension of the correspondence is noted and not needed: every register in
 this paper is finite. What the paper has used everywhere, it now owns.
